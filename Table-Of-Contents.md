@@ -1,5 +1,5 @@
 |SlNo.|Name|Hobbies/Interests|
-|------|----|-----------------|
+|------|----|----------------|
 |1|waseem||sing|
 |2|Ayush||dance|
 |3|shraddha||read|
