@@ -1,4 +1,4 @@
-|Sl No.|Name|Hobbies/Interests|
+|SlNo.|Name|Hobbies/Interests|
 |------|----|-----------------|
 |1|waseem||sing|
 |2|Ayush||dance|
